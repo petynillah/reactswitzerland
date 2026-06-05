@@ -1,6 +1,8 @@
 function Button(){
     return (
-        <button>click me</button>
+        <form action={"/about"}>
+        <button className="button">click me</button>
+        </form>
     );
 }
 
